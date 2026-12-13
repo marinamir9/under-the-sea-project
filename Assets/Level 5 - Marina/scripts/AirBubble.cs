@@ -9,7 +9,7 @@ public class AirBubble : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             
-            OxygenSystem ox = FindObjectOfType<OxygenSystem>();
+            OxygenSystem ox = FindFirstObjectByType<OxygenSystem>();
             if (ox != null)
             {
                 ox.AddOxygen(oxygenBonus);

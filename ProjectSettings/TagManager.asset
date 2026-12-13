@@ -8,11 +8,11 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - Background
+  - 
   - Water
   - UI
-  - Mermaid
-  - submarine
+  - 
+  - 
   - 
   - 
   - 
@@ -40,6 +40,12 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 3799166217
+    locked: 0
+  - name: gameplay
+    uniqueID: 1215541847
     locked: 0
   m_RenderingLayers:
   - Default

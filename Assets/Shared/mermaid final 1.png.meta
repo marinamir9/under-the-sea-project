@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: de5424f8af0168047af487568a0250f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6476872868688145445
+    second: mermaid final 1_0
+  - first:
+      213: -6873443294431156418
+    second: mermaid final 1_1
+  - first:
+      213: 5704006372513796753
+    second: mermaid final 1_2
+  - first:
+      213: 7053530634483257549
+    second: mermaid final 1_3
+  - first:
+      213: -943247563290762066
+    second: mermaid final 1_4
+  - first:
+      213: 6209472256797027894
+    second: mermaid final 1_5
+  - first:
+      213: 5498205148189795821
+    second: mermaid final 1_6
+  - first:
+      213: 444526606200519726
+    second: mermaid final 1_7
+  - first:
+      213: 3940770772319862506
+    second: mermaid final 1_8
+  - first:
+      213: -6230269351348575751
+    second: mermaid final 1_9
+  - first:
+      213: 52140217014612693
+    second: mermaid final 1_10
+  - first:
+      213: 8085240131594434848
+    second: mermaid final 1_11
+  - first:
+      213: -8313015918719440467
+    second: mermaid final 1_12
+  - first:
+      213: -3546793985318015305
+    second: mermaid final 1_13
+  - first:
+      213: 4813522802826896585
+    second: mermaid final 1_14
+  - first:
+      213: -7730638238917677620
+    second: mermaid final 1_15
+  - first:
+      213: 2012034488463705849
+    second: mermaid final 1_16
+  - first:
+      213: 7253004272818650659
+    second: mermaid final 1_17
+  - first:
+      213: 2980778937583979295
+    second: mermaid final 1_18
+  - first:
+      213: -4271819625599724161
+    second: mermaid final 1_19
+  - first:
+      213: 4206474776652367091
+    second: mermaid final 1_20
+  - first:
+      213: 4719026506747878589
+    second: mermaid final 1_21
+  - first:
+      213: -847124680867513989
+    second: mermaid final 1_22
+  - first:
+      213: -1237812877557646155
+    second: mermaid final 1_23
+  - first:
+      213: -3503105243133230308
+    second: mermaid final 1_24
+  - first:
+      213: -8629070626653691093
+    second: mermaid final 1_25
+  - first:
+      213: -2016455348171834405
+    second: mermaid final 1_26
+  - first:
+      213: -1480990836979259003
+    second: mermaid final 1_27
+  - first:
+      213: -1045424182644060383
+    second: mermaid final 1_28
+  - first:
+      213: -2529272292054165221
+    second: mermaid final 1_29
+  - first:
+      213: 1918971456385637966
+    second: mermaid final 1_30
+  - first:
+      213: -9017950428342871577
+    second: mermaid final 1_31
+  - first:
+      213: -583655880133629865
+    second: mermaid final 1_32
+  - first:
+      213: -7674662050265402568
+    second: mermaid final 1_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mermaid final 1_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 236
+        width: 71
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ca581ee8972e950800000000000000
+      internalID: 6476872868688145445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 238
+        width: 78
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37e3a3adbf9c90a0800000000000000
+      internalID: -6873443294431156418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_2
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 255
+        width: 98
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192df3e1393b82f40800000000000000
+      internalID: 5704006372513796753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_3
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 176
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0d5b8adbc23e160800000000000000
+      internalID: 7053530634483257549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_4
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 252
+        width: 65
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea42dc6b659e8e2f0800000000000000
+      internalID: -943247563290762066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_5
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 244
+        width: 84
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ea70d4e1a7c2650800000000000000
+      internalID: 6209472256797027894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_6
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 250
+        width: 91
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5a318937c8d4c40800000000000000
+      internalID: 5498205148189795821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_7
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 260
+        width: 82
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2cbac7d7964b2600800000000000000
+      internalID: 444526606200519726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 168
+        width: 68
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeefd59632e60b630800000000000000
+      internalID: 3940770772319862506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 165
+        width: 56
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f16dd9c803a989a0800000000000000
+      internalID: -6230269351348575751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 165
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2faa9404d39b000800000000000000
+      internalID: 52140217014612693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_11
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 169
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0293b6fef0b843070800000000000000
+      internalID: 8085240131594434848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_12
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 171
+        width: 69
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da96f80f01c32ac80800000000000000
+      internalID: -8313015918719440467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_13
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 170
+        width: 73
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bea0ad79a147cec0800000000000000
+      internalID: -3546793985318015305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_14
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 177
+        width: 61
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c46dbc6c711dc240800000000000000
+      internalID: 4813522802826896585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_15
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 165
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccda24afa7147b490800000000000000
+      internalID: -7730638238917677620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_16
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 87
+        width: 62
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6c6b005be2ceb10800000000000000
+      internalID: 2012034488463705849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_17
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 86
+        width: 68
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32efeb345f8d7a460800000000000000
+      internalID: 7253004272818650659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_18
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 87
+        width: 70
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bc8a0a6aadd5920800000000000000
+      internalID: 2980778937583979295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_19
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 84
+        width: 57
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75169ffea277b4c0800000000000000
+      internalID: -4271819625599724161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_20
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 91
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f44103c586606a30800000000000000
+      internalID: 4206474776652367091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_21
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 88
+        width: 74
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc1c5cfa995d7140800000000000000
+      internalID: 4719026506747878589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_22
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 88
+        width: 75
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79fc6c47986e34f0800000000000000
+      internalID: -847124680867513989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_23
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 85
+        width: 77
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcb5cefeb762dee0800000000000000
+      internalID: -1237812877557646155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_24
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 91
+        width: 79
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c134c347758726fc0800000000000000
+      internalID: -3503105243133230308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_25
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 3
+        width: 56
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23ac8cdbf16f3880800000000000000
+      internalID: -8629070626653691093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_26
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 3
+        width: 56
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbf7c26b8c1404e0800000000000000
+      internalID: -2016455348171834405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_27
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 3
+        width: 59
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5892e3e2ea6727be0800000000000000
+      internalID: -1480990836979259003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_28
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 3
+        width: 57
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12fc5e9ae38ed71f0800000000000000
+      internalID: -1045424182644060383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_29
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 4
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b199fd3404836ecd0800000000000000
+      internalID: -2529272292054165221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_30
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 4
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4edaf75f5e81aa10800000000000000
+      internalID: 1918971456385637966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_31
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 4
+        width: 59
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e99a845dddc9d280800000000000000
+      internalID: -9017950428342871577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_32
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 4
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7582191c11076e7f0800000000000000
+      internalID: -583655880133629865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mermaid final 1_33
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 4
+        width: 59
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83372c2078f1e7590800000000000000
+      internalID: -7674662050265402568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mermaid final 1_0: 6476872868688145445
+      mermaid final 1_1: -6873443294431156418
+      mermaid final 1_10: 52140217014612693
+      mermaid final 1_11: 8085240131594434848
+      mermaid final 1_12: -8313015918719440467
+      mermaid final 1_13: -3546793985318015305
+      mermaid final 1_14: 4813522802826896585
+      mermaid final 1_15: -7730638238917677620
+      mermaid final 1_16: 2012034488463705849
+      mermaid final 1_17: 7253004272818650659
+      mermaid final 1_18: 2980778937583979295
+      mermaid final 1_19: -4271819625599724161
+      mermaid final 1_2: 5704006372513796753
+      mermaid final 1_20: 4206474776652367091
+      mermaid final 1_21: 4719026506747878589
+      mermaid final 1_22: -847124680867513989
+      mermaid final 1_23: -1237812877557646155
+      mermaid final 1_24: -3503105243133230308
+      mermaid final 1_25: -8629070626653691093
+      mermaid final 1_26: -2016455348171834405
+      mermaid final 1_27: -1480990836979259003
+      mermaid final 1_28: -1045424182644060383
+      mermaid final 1_29: -2529272292054165221
+      mermaid final 1_3: 7053530634483257549
+      mermaid final 1_30: 1918971456385637966
+      mermaid final 1_31: -9017950428342871577
+      mermaid final 1_32: -583655880133629865
+      mermaid final 1_33: -7674662050265402568
+      mermaid final 1_4: -943247563290762066
+      mermaid final 1_5: 6209472256797027894
+      mermaid final 1_6: 5498205148189795821
+      mermaid final 1_7: 444526606200519726
+      mermaid final 1_8: 3940770772319862506
+      mermaid final 1_9: -6230269351348575751
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

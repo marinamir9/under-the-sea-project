@@ -121,10 +121,10 @@ TextureImporter:
       name: sub marine_0
       rect:
         serializedVersion: 2
-        x: 15
-        y: 949
-        width: 144
-        height: 75
+        x: 16
+        y: 950
+        width: 142
+        height: 74
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,10 +143,10 @@ TextureImporter:
       name: sub marine_1
       rect:
         serializedVersion: 2
-        x: 162
-        y: 836
-        width: 277
-        height: 188
+        x: 163
+        y: 837
+        width: 275
+        height: 187
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -165,10 +165,10 @@ TextureImporter:
       name: sub marine_2
       rect:
         serializedVersion: 2
-        x: 314
-        y: 995
-        width: 7
-        height: 9
+        x: 315
+        y: 996
+        width: 5
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -187,10 +187,10 @@ TextureImporter:
       name: sub marine_3
       rect:
         serializedVersion: 2
-        x: 436
-        y: 774
-        width: 587
-        height: 250
+        x: 437
+        y: 775
+        width: 585
+        height: 249
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -210,9 +210,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 1023
-        height: 820
+        y: 1
+        width: 1022
+        height: 818
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -231,10 +231,10 @@ TextureImporter:
       name: sub marine_5
       rect:
         serializedVersion: 2
-        x: 143
-        y: 126
-        width: 10
-        height: 8
+        x: 144
+        y: 127
+        width: 8
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -253,10 +253,10 @@ TextureImporter:
       name: sub marine_6
       rect:
         serializedVersion: 2
-        x: 152
-        y: 128
-        width: 13
-        height: 6
+        x: 153
+        y: 129
+        width: 11
+        height: 4
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -275,7 +275,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 9dffb0c4ec8f74340acc6aba36adcfe8
     internalID: 0
     vertices: []
     indices: 

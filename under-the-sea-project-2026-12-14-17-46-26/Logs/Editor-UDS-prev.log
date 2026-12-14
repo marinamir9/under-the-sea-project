@@ -5,5 +5,5 @@ Initialising UDS system complete:
   - Command buffer id: 1052576
   - Command buffer size: 8192
   - Hashmap size: 4194304
-  - Service connected: true
-  - Service working directory: Library/DataStore/
+  - Service connected: false
+Shut down UDS service system complete

@@ -1,22 +1,22 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.6/staging' branch; Version is '6000.6.5f1 (3ff58d469c8a) revision 4191629'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ALSABA" at "2026-12-14T21:24:57.2092547Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ALSABA" at "2026-12-14T21:36:35.1939277Z"
 OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 32575 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-14T21:24:57Z
+Date: 2026-12-14T21:36:35Z
 [Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11856, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              b294d9b87df0465298f116ed3cfa12b4
+  Session Id:              7c3f4065bdd54bed9c414a0a2d562abe
   Correlation Id:          6a7422b302ef2fbee5d199ec381a55c4
-  External correlation Id: 8678352487178282171
+  External correlation Id: 179925789517308133
   Machine Id:              a7GHslxbCoQrElqyqUvJGS0OhgA=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ALSABA" (connect: 0.00s, validation: 0.00s, handshake: 0.11s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ALSABA-notifications" at "2026-12-14T21:24:57.3201088Z"
-[Licensing::Module] Licensing Background thread has ended after 0.11s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ALSABA" (connect: 0.00s, validation: 0.00s, handshake: 0.09s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ALSABA-notifications" at "2026-12-14T21:36:35.2871745Z"
+[Licensing::Module] Licensing Background thread has ended after 0.09s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.6.5f1\Editor\Unity.exe
@@ -24,15 +24,15 @@ C:\Program Files\Unity\Hub\Editor\6000.6.5f1\Editor\Unity.exe
 -batchMode
 -noUpm
 -name
-AssetImportWorkerHW1
+AssetImportWorkerHW0
 -projectPath
 D:/Game/under-the-sea-project/under-the-sea-project-2026-12-14-17-46-26
 -logFile
-Logs/AssetImportWorkerHW1.log
+Logs/AssetImportWorkerHW0.log
 -srvPort
-5562
+7954
 -parentPid
-4828
+30932
 -analyticsCloudUserId
 anonymous
 -analyticsLocalProjectId
@@ -94,12 +94,12 @@ D:/Game/under-the-sea-project/under-the-sea-project-2026-12-14-17-46-26
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [8464]  Target information:
+Player connection [32788]  Target information:
 
-Player connection [8464]  * "[IP] 192.168.100.26 [Port] 0 [Flags] 2 [Guid] 263675921 [EditorId] 263675921 [Version] 1048832 [Id] WindowsEditor(7,Malak) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [32788]  * "[IP] 192.168.100.26 [Port] 0 [Flags] 2 [Guid] 2189769530 [EditorId] 2189769530 [Version] 1048832 [Id] WindowsEditor(7,Malak) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [8464] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [8464] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [32788] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [32788] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -139,13 +139,13 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56744
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56468
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.006530 seconds.
+Registered in 0.004215 seconds.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
@@ -154,24 +154,24 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.341 seconds
-Domain Reload Profiling: 2985ms
-	BeginReloadAssembly (399ms)
-	RebuildCommonClasses (14ms)
-	RebuildNativeTypeToScriptingClass (45ms)
-	initialDomainReloadingComplete (170ms)
-	LoadAllAssembliesAndSetupDomain (1014ms)
-		LoadAssemblies (385ms)
-		TypeCache.Refresh (626ms)
-			TypeCache.ScanAssembly (592ms)
+- Finished resetting the current domain, in  1.433 seconds
+Domain Reload Profiling: 2840ms
+	BeginReloadAssembly (380ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (39ms)
+	initialDomainReloadingComplete (141ms)
+	LoadAllAssembliesAndSetupDomain (834ms)
+		LoadAssemblies (372ms)
+		TypeCache.Refresh (512ms)
+			TypeCache.ScanAssembly (480ms)
 		AnalyzeDomain (1ms)
-	FinalizeReload (1343ms)
+	FinalizeReload (1435ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (8ms)
-			InitializePlatformSupportModulesInManaged (10ms)
-			BeforeProcessingInitializeOnLoad (364ms)
-			ProcessInitializeOnLoadAttributes (314ms)
-			ProcessInitializeOnLoadMethodAttributes (398ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (371ms)
+			ProcessInitializeOnLoadAttributes (294ms)
+			ProcessInitializeOnLoadMethodAttributes (535ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -190,36 +190,45 @@ Native extension for WebGL target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.773 seconds
-Domain Reload Profiling: 2006ms
-	BeginReloadAssembly (540ms)
-		DisableScriptedObjects (26ms)
-		CreateAndSetChildDomain (58ms)
-	RebuildCommonClasses (29ms)
-	RebuildNativeTypeToScriptingClass (40ms)
-	initialDomainReloadingComplete (109ms)
-	LoadAllAssembliesAndSetupDomain (514ms)
-		LoadAssemblies (460ms)
-		TypeCache.Refresh (55ms)
-			TypeCache.ScanAssembly (31ms)
-		AnalyzeDomain (18ms)
-			BuildScriptInfoCaches (15ms)
-	FinalizeReload (775ms)
+- Finished resetting the current domain, in  1.456 seconds
+Domain Reload Profiling: 3239ms
+	BeginReloadAssembly (771ms)
+		DisableScriptedObjects (33ms)
+		CreateAndSetChildDomain (86ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (45ms)
+	initialDomainReloadingComplete (163ms)
+	LoadAllAssembliesAndSetupDomain (784ms)
+		LoadAssemblies (693ms)
+		TypeCache.Refresh (79ms)
+			TypeCache.ScanAssembly (45ms)
+		AnalyzeDomain (19ms)
+			BuildScriptInfoCaches (16ms)
+	FinalizeReload (1458ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			InitializePlatformSupportModulesInManaged (4ms)
-			BeforeProcessingInitializeOnLoad (212ms)
-			ProcessInitializeOnLoadAttributes (149ms)
-			ProcessInitializeOnLoadMethodAttributes (68ms)
-			AfterProcessingInitializeOnLoad (13ms)
-		AwakeInstancesAfterBackupRestoration (14ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (439ms)
+			ProcessInitializeOnLoadAttributes (210ms)
+			ProcessInitializeOnLoadMethodAttributes (88ms)
+			AfterProcessingInitializeOnLoad (15ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
 AcceleratorClientConnectionCallback - disconnected - :0
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 485 unused Assets / (179.0 KB). Loaded Objects now: 1177.
-Memory consumption went from 185.9 MB to 185.7 MB.
-Total: 10.155200 ms (FindLiveObjects: 0.370100 ms CreateObjectMapping: 0.047100 ms MarkObjects: 9.130600 ms  DeleteObjects: 0.312500 ms)
+Unloading 485 unused Assets / (142.9 KB). Loaded Objects now: 1177.
+Memory consumption went from 185.2 MB to 185.1 MB.
+Total: 14.316500 ms (FindLiveObjects: 0.548400 ms CreateObjectMapping: 0.138600 ms MarkObjects: 12.875200 ms  DeleteObjects: 0.374400 ms)
 
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (Unknown). Loaded Objects now: 1177.
+Memory consumption went from 184.7 MB to 184.7 MB.
+Total: 13.516500 ms (FindLiveObjects: 0.428100 ms CreateObjectMapping: 0.028100 ms MarkObjects: 12.697800 ms  DeleteObjects: 0.008800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
 Editor requested this worker to shutdown with reason: Editor is closing down
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server

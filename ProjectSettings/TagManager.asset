@@ -47,5 +47,15 @@ TagManager:
   - name: gameplay
     uniqueID: 1215541847
     locked: 0
+  - name: Coin
+    uniqueID: 1525661803
+    locked: 0
+  - name: Fish
+    uniqueID: 3846248783
+    locked: 0
+  - name: Count
+    uniqueID: 2813486375
+    locked: 0
   m_RenderingLayers:
   - Default
+  m_MigratedRenderPipelines: []

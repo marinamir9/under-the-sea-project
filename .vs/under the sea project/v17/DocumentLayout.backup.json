@@ -3,11 +3,15 @@
   "WorkspaceRootPath": "E:\\under the sea project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B872D774-0080-FA3D-DC88-F8D6E071A64F}|Assembly-CSharp.csproj|E:\\under the sea project\\assets\\level 5 - marina\\scripts\\airbubble.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B872D774-0080-FA3D-DC88-F8D6E071A64F}|Assembly-CSharp.csproj|e:\\under the sea project\\assets\\textmesh pro\\shaders\\tmp_sdf-mobile.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{B872D774-0080-FA3D-DC88-F8D6E071A64F}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_sdf-mobile.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B872D774-0080-FA3D-DC88-F8D6E071A64F}|Assembly-CSharp.csproj|e:\\under the sea project\\assets\\level 5 - marina\\scripts\\airbubble.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B872D774-0080-FA3D-DC88-F8D6E071A64F}|Assembly-CSharp.csproj|solutionrelative:assets\\level 5 - marina\\scripts\\airbubble.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B872D774-0080-FA3D-DC88-F8D6E071A64F}|Assembly-CSharp.csproj|e:\\under the sea project\\assets\\level 5 - marina\\scripts\\oxygensystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B872D774-0080-FA3D-DC88-F8D6E071A64F}|Assembly-CSharp.csproj|E:\\under the sea project\\assets\\level 5 - marina\\scripts\\oxygensystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B872D774-0080-FA3D-DC88-F8D6E071A64F}|Assembly-CSharp.csproj|solutionrelative:assets\\level 5 - marina\\scripts\\oxygensystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -34,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -42,7 +46,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
+              "Title": "TMP_SDF-Mobile.shader",
+              "DocumentMoniker": "E:\\under the sea project\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile.shader",
+              "ToolTip": "E:\\under the sea project\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-12-13T20:30:50.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "testMovement.cs",
               "DocumentMoniker": "E:\\under the sea project\\Assets\\Level 5 - Marina\\scripts\\testMovement.cs",
               "RelativeDocumentMoniker": "Assets\\Level 5 - Marina\\scripts\\testMovement.cs",
@@ -54,7 +71,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "OxygenSystem.cs",
               "DocumentMoniker": "E:\\under the sea project\\Assets\\Level 5 - Marina\\scripts\\OxygenSystem.cs",
               "RelativeDocumentMoniker": "Assets\\Level 5 - Marina\\scripts\\OxygenSystem.cs",
@@ -62,12 +79,11 @@
               "RelativeToolTip": "Assets\\Level 5 - Marina\\scripts\\OxygenSystem.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T15:58:41.773Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-13T15:58:41.773Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "RescueSubmarine.cs",
               "DocumentMoniker": "E:\\under the sea project\\Assets\\Level 5 - Marina\\scripts\\RescueSubmarine.cs",
               "RelativeDocumentMoniker": "Assets\\Level 5 - Marina\\scripts\\RescueSubmarine.cs",
@@ -79,7 +95,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "RockSpawner.cs",
               "DocumentMoniker": "E:\\under the sea project\\Assets\\Level 5 - Marina\\scripts\\RockSpawner.cs",
               "RelativeDocumentMoniker": "Assets\\Level 5 - Marina\\scripts\\RockSpawner.cs",
@@ -91,7 +107,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "FallingRocks.cs",
               "DocumentMoniker": "E:\\under the sea project\\Assets\\Level 5 - Marina\\scripts\\FallingRocks.cs",
               "RelativeDocumentMoniker": "Assets\\Level 5 - Marina\\scripts\\FallingRocks.cs",
@@ -103,7 +119,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "AirBubble.cs",
               "DocumentMoniker": "E:\\under the sea project\\Assets\\Level 5 - Marina\\scripts\\AirBubble.cs",
               "RelativeDocumentMoniker": "Assets\\Level 5 - Marina\\scripts\\AirBubble.cs",

@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\level 2 -samaa\\scripts\\FishHazard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\level 2 -samaa\\scripts\\FishHazard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\level 2 -samaa\\scripts\\crysalDetection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\level 2 -samaa\\scripts\\crysalDetection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\level 2 -samaa\\scripts\\CrystalManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\level 2 -samaa\\scripts\\CrystalManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\Level 5 - Marina\\scripts\\OxygenSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Level 5 - Marina\\scripts\\OxygenSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\Level 5 - Marina\\scripts\\testMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Level 5 - Marina\\scripts\\testMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\level 2 -sama\\scripts\\FishHazard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\level 2 -sama\\scripts\\FishHazard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CrystalManager.cs",
+              "DocumentMoniker": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\level 2 -samaa\\scripts\\CrystalManager.cs",
+              "RelativeDocumentMoniker": "Assets\\level 2 -samaa\\scripts\\CrystalManager.cs",
+              "ToolTip": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\level 2 -samaa\\scripts\\CrystalManager.cs",
+              "RelativeToolTip": "Assets\\level 2 -samaa\\scripts\\CrystalManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T02:55:23.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "crysalDetection.cs",
+              "DocumentMoniker": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\level 2 -samaa\\scripts\\crysalDetection.cs",
+              "RelativeDocumentMoniker": "Assets\\level 2 -samaa\\scripts\\crysalDetection.cs",
+              "ToolTip": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\level 2 -samaa\\scripts\\crysalDetection.cs",
+              "RelativeToolTip": "Assets\\level 2 -samaa\\scripts\\crysalDetection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T02:52:24.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FishHazard.cs",
+              "DocumentMoniker": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\level 2 -samaa\\scripts\\FishHazard.cs",
+              "RelativeDocumentMoniker": "Assets\\level 2 -samaa\\scripts\\FishHazard.cs",
+              "ToolTip": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\level 2 -samaa\\scripts\\FishHazard.cs",
+              "RelativeToolTip": "Assets\\level 2 -samaa\\scripts\\FishHazard.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T01:16:32.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "testMovement.cs",
+              "DocumentMoniker": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\Level 5 - Marina\\scripts\\testMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Level 5 - Marina\\scripts\\testMovement.cs",
+              "ToolTip": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\Level 5 - Marina\\scripts\\testMovement.cs",
+              "RelativeToolTip": "Assets\\Level 5 - Marina\\scripts\\testMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T00:41:24.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OxygenSystem.cs",
+              "DocumentMoniker": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\Level 5 - Marina\\scripts\\OxygenSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Level 5 - Marina\\scripts\\OxygenSystem.cs",
+              "ToolTip": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\Level 5 - Marina\\scripts\\OxygenSystem.cs",
+              "RelativeToolTip": "Assets\\Level 5 - Marina\\scripts\\OxygenSystem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:55:10.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FishHazard.cs",
+              "DocumentMoniker": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\level 2 -sama\\scripts\\FishHazard.cs",
+              "RelativeDocumentMoniker": "Assets\\level 2 -sama\\scripts\\FishHazard.cs",
+              "ToolTip": "C:\\Users\\CRIZMA MEGA STORE\\OneDrive\\Desktop\\under-the-sea-project\\Assets\\level 2 -sama\\scripts\\FishHazard.cs",
+              "RelativeToolTip": "Assets\\level 2 -sama\\scripts\\FishHazard.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:38:48.375Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

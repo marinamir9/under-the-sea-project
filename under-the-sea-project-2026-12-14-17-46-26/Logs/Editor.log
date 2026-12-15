@@ -1,0 +1,401 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 26960)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 22872)
+VBCSCompiler prewarm took 48.80 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.5f1 (3ff58d469c8a) revision 4191629'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ALSABA" at "2026-12-14T22:27:24.4082944Z"
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 32575 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-14T22:27:24Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11856, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              723b8fe28f0d4717867ae745f1a5593b
+  Correlation Id:          6a7422b302ef2fbee5d199ec381a55c4
+  External correlation Id: 5995658246319831859
+  Machine Id:              a7GHslxbCoQrElqyqUvJGS0OhgA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ALSABA" (connect: 0.00s, validation: 0.00s, handshake: 0.16s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ALSABA-notifications" at "2026-12-14T22:27:24.5721139Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token 3r7YMusruv...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 11270724277404-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.03
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.20s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.5f1\Editor\Unity.exe
+-projectpath
+D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-ALSABA
+-hubSessionId
+8f490c73-96fc-40a3-9811-aceaf3942527
+-accessToken
+3r7YMusruv7t8jUM078wupJAggWJLgSnXsA3-qL3b_Y00af
+Successfully changed project path to: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26
+D:/Game/under-the-sea-project/under-the-sea-project-2026-12-14-17-46-26
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [16184]  Target information:
+
+Player connection [16184]  * "[IP] 192.168.1.4 [Port] 55504 [Flags] 2 [Guid] 3570107159 [EditorId] 3570107159 [Version] 1048832 [Id] WindowsEditor(7,Malak) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [16184] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [16184] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-33468" after 0.5 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: f756c7ebd381edd713756160c3c867b0
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/Game/under-the-sea-project/under-the-sea-project-2026-12-14-17-46-26Unity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.5f1 (3ff58d469c8a)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Game/under-the-sea-project/under-the-sea-project-2026-12-14-17-46-26/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA Quadro T1000
+[D3D12 Device Filter] Driver Version: 32.0.15.9671
+[D3D12 Device Filter] Feature Level: 12.1
+[D3D12 Device Filter] Graphics Memory: 3935 MB
+[D3D12 Device Filter] Processor Count: 12
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA Quadro T1000 (ID=0x1fb9)
+    Vendor:          NVIDIA
+    VRAM:            3935 MB
+    App VRAM Budget: 3344 MB
+    Driver:          32.0.15.9671
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56468
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.5f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003664 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.644 seconds
+Domain Reload Profiling: 2842ms
+	BeginReloadAssembly (365ms)
+		CreateAndSetChildDomain (19ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (82ms)
+	initialDomainReloadingComplete (122ms)
+	LoadAllAssembliesAndSetupDomain (609ms)
+		LoadAssemblies (334ms)
+		TypeCache.Refresh (411ms)
+			TypeCache.ScanAssembly (387ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1646ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (240ms)
+			ProcessInitializeOnLoadAttributes (297ms)
+			ProcessInitializeOnLoadMethodAttributes (647ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 42 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ide.rider@3.0.38 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.test-framework@1.8.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.test-framework@80f691d4262b)
+    com.unity.ext.nunit@2.1.0 (location: D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.03 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.5f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Game/under-the-sea-project/under-the-sea-project-2026-12-14-17-46-26
+ExitCode: 0 Duration: 0s426ms
+[193/200    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.37 seconds), 1 items updated, 200 evaluated
+AssetDatabase: script compilation time: 1.222812s
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.017 seconds
+Domain Reload Profiling: 2112ms
+	BeginReloadAssembly (552ms)
+		DisableScriptedObjects (50ms)
+		CreateAndSetChildDomain (168ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (76ms)
+	LoadAllAssembliesAndSetupDomain (414ms)
+		LoadAssemblies (365ms)
+		TypeCache.Refresh (26ms)
+			TypeCache.ScanAssembly (17ms)
+		AnalyzeDomain (17ms)
+			BuildScriptInfoCaches (14ms)
+	FinalizeReload (1020ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (211ms)
+			ProcessInitializeOnLoadAttributes (230ms)
+			ProcessInitializeOnLoadMethodAttributes (112ms)
+			AfterProcessingInitializeOnLoad (15ms)
+		AwakeInstancesAfterBackupRestoration (69ms)
+Starting new worker id: 0 with log in D:/Game/under-the-sea-project/under-the-sea-project-2026-12-14-17-46-26/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=4bd43e37e7ff89b4db29ef1f8e703d1d): Total: 3.824 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1317 ms
+		Asset DB Callback time: managed=60 ms, native=31 ms
+		Scripting: domain reloads=1, domain reload time=1161 ms, compile time=1229 ms, other=23 ms
+		Project Asset Count: scripts=169, non-scripts=61
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 34.414ms
+	ApplyChangesToAssetFolders: 0.887ms
+	Scan: 46.096ms
+	Collect global state as custom dependencies: 25.193ms
+	CategorizeScriptCompilationAssets: 16.606ms
+	ProcessAssetsWithTransientArtifactChanges: 10.591ms
+	CategorizeAssets: 2.529ms
+	CompileScripts: 1229.398ms
+	ImportOutOfDateAssets: 1040.725ms (1021.344ms without children)
+		UnloadImportedAssets: 2.825ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.086ms
+		ImportSchedulerStart: 16.465ms
+	PostProcessAllAssets: 61.038ms
+		MonoPostProcessAllAssets: 60.928ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 22.850ms
+			SyncVS.PostprocessSyncProject 7.292ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.892ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.489ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.573ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.425ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.328ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.160ms
+	UnloadStreamsBegin: 3.880ms
+	Untracked: 1314.477ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Scanning for USB devices : 2.365ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-under-the-sea-project-2026-12-14-17-46-26
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: V (86) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: i (105) to any virtual key
+GetVirtualKey: Could not map char: l (108) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: k (107) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: P (80) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: g (103) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: u (117) to any virtual key
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 497 unused Assets / (0.6 MB). Loaded Objects now: 1237.
+Memory consumption went from 244.0 MB to 243.5 MB.
+Total: 10.540200 ms (FindLiveObjects: 0.483300 ms CreateObjectMapping: 0.044300 ms MarkObjects: 9.255400 ms  DeleteObjects: 0.489000 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/ALSABA/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@latest">Input System package</a> instead.
+<RI> Initializing input.
+<RI> Input initialized.
+[Project] Loading completed in 13.475 seconds
+	Project init time: 				10.548 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.525 seconds
+		Asset Database init time: 		0.869 seconds
+		Global illumination init time: 	0.005 seconds
+		Assemblies load time: 			2.965 seconds
+		Unity extensions init time: 	0.005 seconds
+		Asset Database refresh time: 	3.824 seconds
+	Scene opening time: 			2.446 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797287257805,"processId":33468,"projectLoad":13.474648,"projectInit":10.5483766,"templateInit":0.0,"packageManagerInit":0.5251603,"assetDatabaseInit":0.8687375,"globalIlluminationInit":0.0051571,"assembliesLoad":2.9653796,"unityExtensionsInit":0.0047501,"assetDatabaseRefresh":3.8243462,"sceneOpening":2.4460277}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797287257805,"processId":33468,"editorVersion":"6000.6.5f1 (3ff58d469c8a)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Asset Pipeline Refresh (id=f2837bb69d3192745ba57a55d6585c5c): Total: 0.060 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Worker ready: AssetImportWorkerHW0 0
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Created GICache directory at C:/Users/ALSABA/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.034s, timestamps: [15.315 - 15.349]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "3r7YMusr"... (expires: 2026-12-15T00:09:01Z)
+MonoPathRemapper: Attempts to remap: 5758; Successful remaps: 1170
+Serialized file version minimum: 23, current 23
+[LAYOUT] About to save layout D:\Game\under-the-sea-project\under-the-sea-project-2026-12-14-17-46-26\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/ALSABA/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-ALSABA-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-ALSABA channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 00000000000040AC, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000040AC, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4808
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797287265803,"processId":33468,"allocatedMemory":11297893,"memoryLabels":[{"Default":169973},{"Permanent":15516},{"NewDelete":71137},{"Thread":4205640},{"Manager":32448},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":850189},{"Material":132},{"GfxDevice":62040},{"Animation":952},{"Audio":984},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":131640},{"Input":42840},{"JobScheduler":256},{"TextLib":19030},{"Mono":48},{"ScriptingNativeRuntime":1210712},{"BaseObject":49200},{"Resource":1444},{"Renderer":2504},{"Transform":4685},{"File":4416},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":306453},{"StaticString":3808},{"Utility":2674437},{"Curl":48},{"PoolAlloc":2168},{"AI":80},{"TypeTree":17165},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7584},{"WebRequest":13037},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"Camera":817},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":267608},{"EditorUtility":171861},{"VersionControl":8},{"Undo":931},{"AssetDatabase":413737},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36968},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":262},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3602},{"Windowing":456},{"Licensing":12806},{"AssetReference":32},{"IPCStream":32}]}

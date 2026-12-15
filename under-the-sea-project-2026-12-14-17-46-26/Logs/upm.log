@@ -1,0 +1,27 @@
+[2026-12-14T22:27:25.277Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.5f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 33468 --ipc-path Unity-Upm-33468 -l 2 --log-file D:\\Game\\under-the-sea-project\\under-the-sea-project-2026-12-14-17-46-26/Logs/upm.log
+[2026-12-14T22:27:25.370Z][INFO] IPC server started (IPC path=Unity-Upm-33468).
+[2026-12-14T22:27:25.371Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-33468.
+[2026-12-14T22:27:30.329Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T22:27:30.610Z][INFO] project:list-packages --> 200 (281 ms)
+[2026-12-14T22:27:30.652Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-14T22:27:30.660Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-14T22:27:30.666Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T22:27:30.843Z][INFO] project:list-packages --> 200 (177 ms)
+[2026-12-14T22:27:34.360Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T22:27:34.454Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T22:27:34.489Z][INFO] project:list-packages --> 200 (129 ms)
+[2026-12-14T22:27:34.577Z][INFO] project:list-packages --> 200 (123 ms)
+[2026-12-14T22:27:34.598Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-14T22:27:34.606Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-14T22:27:37.724Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T22:27:37.884Z][INFO] project:list-packages --> 200 (160 ms)
+[2026-12-14T22:27:41.889Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T22:27:43.083Z][INFO] project:list-packages --> 200 (1195 ms)
